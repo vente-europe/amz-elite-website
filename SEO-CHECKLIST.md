@@ -1,6 +1,6 @@
 # SEO / AI Optimization Checklist - AMZ Elite Website
 
-> **Single source of truth** for how every page on tomaszmickiewicz.eu is optimized for
+> **Single source of truth** for how every page on tomaszmickiewicz.com is optimized for
 > Google Search and the AI features built on top of it (AI Overviews, AI Mode).
 > Derived from Google's official AI Optimization Guide:
 > https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
@@ -66,7 +66,7 @@ match this structurally. Placeholders in `{{...}}`:
 | `{{OG_DESCRIPTION}}` | Social-share description (may equal META_DESCRIPTION, shorter is fine) |
 | `{{SLUG}}` | URL slug, e.g. `jak-skalowac-ppc-2026` |
 | `{{CATEGORY}}` | Article section, e.g. `Amazon PPC` |
-| `{{IMAGE_URL}}` | Absolute https URL of the share image. If the post has a thumbnail use `https://tomaszmickiewicz.eu/assets/img/blog/{{SLUG}}.jpg`; if not, fall back to the profile picture URL used by older posts. |
+| `{{IMAGE_URL}}` | Absolute https URL of the share image. If the post has a thumbnail use `https://tomaszmickiewicz.com/assets/img/blog/{{SLUG}}.jpg`; if not, fall back to the profile picture URL used by older posts. |
 | `{{DATE_ISO}}` | Publish date, `YYYY-MM-DD` |
 | `{{DATE_MODIFIED_ISO}}` | Last-modified date, `YYYY-MM-DD`. Equals `{{DATE_ISO}}` on publish; bump it whenever the post is edited. |
 | `{{BREADCRUMB_NAME}}` | Short post name for breadcrumb position 3 |
@@ -78,12 +78,12 @@ match this structurally. Placeholders in `{{...}}`:
 <meta name="description" content="{{META_DESCRIPTION}}">
 <meta name="author" content="Tomasz Mickiewicz">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://tomaszmickiewicz.eu/posts/{{SLUG}}.html">
+<link rel="canonical" href="https://tomaszmickiewicz.com/posts/{{SLUG}}.html">
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Tomasz Mickiewicz - AMZ Elite">
 <meta property="og:locale" content="pl_PL">
-<meta property="og:url" content="https://tomaszmickiewicz.eu/posts/{{SLUG}}.html">
+<meta property="og:url" content="https://tomaszmickiewicz.com/posts/{{SLUG}}.html">
 <meta property="og:title" content="{{TITLE}}">
 <meta property="og:description" content="{{OG_DESCRIPTION}}">
 <meta property="og:image" content="{{IMAGE_URL}}">
@@ -110,9 +110,9 @@ match this structurally. Placeholders in `{{...}}`:
   "dateModified": "{{DATE_MODIFIED_ISO}}",
   "inLanguage": "pl-PL",
   "articleSection": "{{CATEGORY}}",
-  "author": { "@type": "Person", "name": "Tomasz Mickiewicz", "url": "https://tomaszmickiewicz.eu/" },
-  "publisher": { "@type": "Person", "name": "Tomasz Mickiewicz", "url": "https://tomaszmickiewicz.eu/" },
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://tomaszmickiewicz.eu/posts/{{SLUG}}.html" }
+  "author": { "@type": "Person", "name": "Tomasz Mickiewicz", "url": "https://tomaszmickiewicz.com/" },
+  "publisher": { "@type": "Person", "name": "Tomasz Mickiewicz", "url": "https://tomaszmickiewicz.com/" },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://tomaszmickiewicz.com/posts/{{SLUG}}.html" }
 }
 </script>
 <script type="application/ld+json">
@@ -120,8 +120,8 @@ match this structurally. Placeholders in `{{...}}`:
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://tomaszmickiewicz.eu/"},
-    {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://tomaszmickiewicz.eu/blog.html"},
+    {"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://tomaszmickiewicz.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://tomaszmickiewicz.com/blog.html"},
     {"@type": "ListItem", "position": 3, "name": "{{BREADCRUMB_NAME}}"}
   ]
 }

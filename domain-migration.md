@@ -1,5 +1,7 @@
 # Domain Migration - tomaszmickiewicz.eu → DNS at 1&1 / IONOS
 
+> **2026-12-08: NIEAKTUALNE.** Domena tomaszmickiewicz.eu wygasła (kwarantanna EURid). Nowa domena: **tomaszmickiewicz.com** (GoDaddy). Poniżej historyczny zapis migracji z maja 2026.
+
 > Goal: move DNS control from Hekko / cyber-folks (third party, access lost) to your own 1&1/IONOS account - with zero downtime for website AND email.
 > Created: 2026-05-18
 >

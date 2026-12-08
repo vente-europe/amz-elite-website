@@ -1,6 +1,6 @@
 # Blog Translation Prompt (AMZ Elite)
 
-Adapted from `projects/Newsletter/templates/translation-prompt.md` for **long-form blog posts** on tomaszmickiewicz.eu. Do NOT edit the newsletter prompt — edit this one.
+Adapted from `projects/Newsletter/templates/translation-prompt.md` for **long-form blog posts** on tomaszmickiewicz.com. Do NOT edit the newsletter prompt — edit this one.
 
 You are translating an English industry article into a Polish **blog post** for Tomasz Mickiewicz (AMZ Elite). Output should read like an original analytical piece written by Tom, not a translation.
 
